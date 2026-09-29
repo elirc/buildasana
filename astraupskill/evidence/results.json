@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "total": 9,
+  "passedTests": 9,
+  "failed": 0,
+  "testCountMeaning": "9 discovered xUnit tests:3existing+6new; HTTP is one of9.",
+  "checks": [
+    "backend-restore-01",
+    "backend-build-release-06",
+    "backend-test-release-05",
+    "frontend-build-01",
+    "frontend-lint-01"
+  ],
+  "limits": [
+    "In-memory shared references and dictionary locks do not supply durable transactions, aggregate rollback, or cross-request isolation; save/audit/automation sequences can still partially complete on infrastructure failure.",
+    "Demo actor/role headers are not authentication or tenant membership enforcement.",
+    "Nine tests cover domain/service guards and one real loopback HTTP invalid-status request; no live database, browser, external webhook or native .NET 8 runtime was tested.",
+    "Legacy unsupported automation audit skipping was source-reviewed but not directly injected in the suite; positive automation asserts DTO state and audit presence, not exact audit cardinality or reloaded persistence.",
+    "Frontend retains API-unavailable mock fallback and local-only board changes; build repairs do not add persistent frontend CRUD.",
+    "The HTTP test used a fixed local port 51937, a Release prebuild and major roll-forward on this machine; its 40 readiness attempts could be slow. (Superseded: the HTTP checks now run in-process via WebApplicationFactory<Program>; see astraupskill/04-TESTING-AND-DEBUGGING.md and the fix-pass section of VERIFICATION.md.) Other existing input-constructor errors and concurrency gaps remain."
+  ]
+}

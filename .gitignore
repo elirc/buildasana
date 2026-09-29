@@ -1,0 +1,11 @@
+bin/
+obj/
+node_modules/
+dist/
+.vite/
+.vs/
+.idea/
+*.user
+*.suo
+*.log
+.env

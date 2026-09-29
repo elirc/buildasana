@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="5984d079-9579-4f00-9817-c646f8afa951" name="Owner@DESKTOP-T0PFEUT 2026-09-12 14:36:39" runUser="DESKTOP-T0PFEUT\Owner" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-09-12T14:36:39.4434410-07:00" queuing="2026-09-12T14:36:39.4434419-07:00" start="2026-09-12T14:36:26.5277680-07:00" finish="2026-09-12T14:37:25.2130460-07:00" />
+  <TestSettings name="default" id="4b866a7d-de42-478d-8d19-cca4fb8e8100">
+    <Deployment runDeploymentRoot="Owner_DESKTOP-T0PFEUT_2026-09-12_14_36_39" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="b760edbc-83d0-4e7d-af5f-e0e2172f0a6e" testId="5346e344-6e93-af7a-f676-fe2f3821404f" testName="BuildAsana.Application.Tests.WorkManagementServiceTests.InvalidTaskPlan_PreservesAllExistingFields" computerName="DESKTOP-T0PFEUT" duration="00:00:00.7807615" startTime="2026-09-12T14:36:38.0003958-07:00" endTime="2026-09-12T14:36:38.0003968-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b760edbc-83d0-4e7d-af5f-e0e2172f0a6e" />
+    <UnitTestResult executionId="1d448f2f-55ed-4f53-9940-6b46bbd4da20" testId="ee73f70a-d12c-22c0-d9de-8a42e010482c" testName="BuildAsana.Application.Tests.WorkManagementServiceTests.MissingGoalOwner_DoesNotSaveGoalOrAudit" computerName="DESKTOP-T0PFEUT" duration="00:00:00.2621889" startTime="2026-09-12T14:36:37.2210072-07:00" endTime="2026-09-12T14:36:37.2212267-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1d448f2f-55ed-4f53-9940-6b46bbd4da20" />
+    <UnitTestResult executionId="e2f6c6a7-9274-481b-a934-b211e6b90bb3" testId="470e9095-5f5f-6538-74c7-0b8e32e7ce8a" testName="BuildAsana.Application.Tests.WorkManagementServiceTests.Dashboard_IncludesSeededPortfolioHealth" computerName="DESKTOP-T0PFEUT" duration="00:00:00.0247242" startTime="2026-09-12T14:37:24.3378739-07:00" endTime="2026-09-12T14:37:24.3378953-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e2f6c6a7-9274-481b-a934-b211e6b90bb3" />
+    <UnitTestResult executionId="799834b8-13d1-45fd-83c4-8b96606bc532" testId="d6be3663-47dd-a602-6610-0ef6a781afeb" testName="BuildAsana.Application.Tests.WorkManagementServiceTests.Contributor_CannotCreateAutomationRule" computerName="DESKTOP-T0PFEUT" duration="00:00:00.0039466" startTime="2026-09-12T14:37:24.3127723-07:00" endTime="2026-09-12T14:37:24.3127728-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="799834b8-13d1-45fd-83c4-8b96606bc532" />
+    <UnitTestResult executionId="2eeab74c-6994-4525-a1c1-9c5afa02990e" testId="7cedd691-61ae-b4ed-4535-92b31c8ec458" testName="BuildAsana.Application.Tests.WorkManagementServiceTests.CommentAutomation_CanRequireApproval" computerName="DESKTOP-T0PFEUT" duration="00:00:00.0125220" startTime="2026-09-12T14:37:24.3630881-07:00" endTime="2026-09-12T14:37:24.3630887-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2eeab74c-6994-4525-a1c1-9c5afa02990e" />
+    <UnitTestResult executionId="48b04fd8-00f3-40fc-84b9-7cb6cf124dac" testId="fc0c7bd8-9876-8dc8-845d-60026f523019" testName="BuildAsana.Application.Tests.WorkManagementServiceTests.InvalidAutomationInputs_DoNotSaveRulesOrAudits" computerName="DESKTOP-T0PFEUT" duration="00:00:00.0120511" startTime="2026-09-12T14:37:24.3502816-07:00" endTime="2026-09-12T14:37:24.3502821-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="48b04fd8-00f3-40fc-84b9-7cb6cf124dac" />
+    <UnitTestResult executionId="7d5ad500-fc67-46f5-b689-3614e149c139" testId="fe025268-0b08-9615-f696-37612155faab" testName="BuildAsana.Application.Tests.WorkManagementServiceTests.HttpInvalidStatus_IsAClientFailure" computerName="DESKTOP-T0PFEUT" duration="00:00:45.8816549" startTime="2026-09-12T14:37:24.1670059-07:00" endTime="2026-09-12T14:37:24.1670067-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7d5ad500-fc67-46f5-b689-3614e149c139" />
+    <UnitTestResult executionId="30fc2226-574a-4c67-8555-2a1d984ea798" testId="be30999f-9617-8b5f-c50a-cf184a91423d" testName="BuildAsana.Application.Tests.WorkManagementServiceTests.DeniedTaskWrite_AddsNoTaskOrAudit" computerName="DESKTOP-T0PFEUT" duration="00:00:00.0765758" startTime="2026-09-12T14:37:24.2529768-07:00" endTime="2026-09-12T14:37:24.2529773-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="30fc2226-574a-4c67-8555-2a1d984ea798" />
+    <UnitTestResult executionId="92846774-00de-415e-8e92-0e0478999efa" testId="1c390464-843a-afc2-23b6-8a8dde4ee9b8" testName="BuildAsana.Application.Tests.WorkManagementServiceTests.CaseInsensitiveStatusAutomation_ExecutesAndAuditsOnlyWhenRun" computerName="DESKTOP-T0PFEUT" duration="00:00:00.0552299" startTime="2026-09-12T14:37:24.3085601-07:00" endTime="2026-09-12T14:37:24.3085607-07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="92846774-00de-415e-8e92-0e0478999efa" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="BuildAsana.Application.Tests.WorkManagementServiceTests.CommentAutomation_CanRequireApproval" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\buildasana.application.tests\bin\release\net8.0\buildasana.application.tests.dll" id="7cedd691-61ae-b4ed-4535-92b31c8ec458">
+      <Execution id="2eeab74c-6994-4525-a1c1-9c5afa02990e" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\BuildAsana.Application.Tests\bin\Release\net8.0\BuildAsana.Application.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildAsana.Application.Tests.WorkManagementServiceTests" name="CommentAutomation_CanRequireApproval" />
+    </UnitTest>
+    <UnitTest name="BuildAsana.Application.Tests.WorkManagementServiceTests.HttpInvalidStatus_IsAClientFailure" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\buildasana.application.tests\bin\release\net8.0\buildasana.application.tests.dll" id="fe025268-0b08-9615-f696-37612155faab">
+      <Execution id="7d5ad500-fc67-46f5-b689-3614e149c139" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\BuildAsana.Application.Tests\bin\Release\net8.0\BuildAsana.Application.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildAsana.Application.Tests.WorkManagementServiceTests" name="HttpInvalidStatus_IsAClientFailure" />
+    </UnitTest>
+    <UnitTest name="BuildAsana.Application.Tests.WorkManagementServiceTests.MissingGoalOwner_DoesNotSaveGoalOrAudit" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\buildasana.application.tests\bin\release\net8.0\buildasana.application.tests.dll" id="ee73f70a-d12c-22c0-d9de-8a42e010482c">
+      <Execution id="1d448f2f-55ed-4f53-9940-6b46bbd4da20" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\BuildAsana.Application.Tests\bin\Release\net8.0\BuildAsana.Application.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildAsana.Application.Tests.WorkManagementServiceTests" name="MissingGoalOwner_DoesNotSaveGoalOrAudit" />
+    </UnitTest>
+    <UnitTest name="BuildAsana.Application.Tests.WorkManagementServiceTests.InvalidAutomationInputs_DoNotSaveRulesOrAudits" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\buildasana.application.tests\bin\release\net8.0\buildasana.application.tests.dll" id="fc0c7bd8-9876-8dc8-845d-60026f523019">
+      <Execution id="48b04fd8-00f3-40fc-84b9-7cb6cf124dac" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\BuildAsana.Application.Tests\bin\Release\net8.0\BuildAsana.Application.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildAsana.Application.Tests.WorkManagementServiceTests" name="InvalidAutomationInputs_DoNotSaveRulesOrAudits" />
+    </UnitTest>
+    <UnitTest name="BuildAsana.Application.Tests.WorkManagementServiceTests.DeniedTaskWrite_AddsNoTaskOrAudit" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\buildasana.application.tests\bin\release\net8.0\buildasana.application.tests.dll" id="be30999f-9617-8b5f-c50a-cf184a91423d">
+      <Execution id="30fc2226-574a-4c67-8555-2a1d984ea798" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\BuildAsana.Application.Tests\bin\Release\net8.0\BuildAsana.Application.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildAsana.Application.Tests.WorkManagementServiceTests" name="DeniedTaskWrite_AddsNoTaskOrAudit" />
+    </UnitTest>
+    <UnitTest name="BuildAsana.Application.Tests.WorkManagementServiceTests.Dashboard_IncludesSeededPortfolioHealth" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\buildasana.application.tests\bin\release\net8.0\buildasana.application.tests.dll" id="470e9095-5f5f-6538-74c7-0b8e32e7ce8a">
+      <Execution id="e2f6c6a7-9274-481b-a934-b211e6b90bb3" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\BuildAsana.Application.Tests\bin\Release\net8.0\BuildAsana.Application.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildAsana.Application.Tests.WorkManagementServiceTests" name="Dashboard_IncludesSeededPortfolioHealth" />
+    </UnitTest>
+    <UnitTest name="BuildAsana.Application.Tests.WorkManagementServiceTests.Contributor_CannotCreateAutomationRule" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\buildasana.application.tests\bin\release\net8.0\buildasana.application.tests.dll" id="d6be3663-47dd-a602-6610-0ef6a781afeb">
+      <Execution id="799834b8-13d1-45fd-83c4-8b96606bc532" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\BuildAsana.Application.Tests\bin\Release\net8.0\BuildAsana.Application.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildAsana.Application.Tests.WorkManagementServiceTests" name="Contributor_CannotCreateAutomationRule" />
+    </UnitTest>
+    <UnitTest name="BuildAsana.Application.Tests.WorkManagementServiceTests.InvalidTaskPlan_PreservesAllExistingFields" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\buildasana.application.tests\bin\release\net8.0\buildasana.application.tests.dll" id="5346e344-6e93-af7a-f676-fe2f3821404f">
+      <Execution id="b760edbc-83d0-4e7d-af5f-e0e2172f0a6e" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\BuildAsana.Application.Tests\bin\Release\net8.0\BuildAsana.Application.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildAsana.Application.Tests.WorkManagementServiceTests" name="InvalidTaskPlan_PreservesAllExistingFields" />
+    </UnitTest>
+    <UnitTest name="BuildAsana.Application.Tests.WorkManagementServiceTests.CaseInsensitiveStatusAutomation_ExecutesAndAuditsOnlyWhenRun" storage="c:\users\owner\desktop\astraorganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\buildasana.application.tests\bin\release\net8.0\buildasana.application.tests.dll" id="1c390464-843a-afc2-23b6-8a8dde4ee9b8">
+      <Execution id="92846774-00de-415e-8e92-0e0478999efa" />
+      <TestMethod codeBase="C:\Users\Owner\Desktop\AstraOrganized2\astra-remaining-improvements\stage\e09d7ae4ffff\backend\tests\BuildAsana.Application.Tests\bin\Release\net8.0\BuildAsana.Application.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="BuildAsana.Application.Tests.WorkManagementServiceTests" name="CaseInsensitiveStatusAutomation_ExecutesAndAuditsOnlyWhenRun" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="5346e344-6e93-af7a-f676-fe2f3821404f" executionId="b760edbc-83d0-4e7d-af5f-e0e2172f0a6e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ee73f70a-d12c-22c0-d9de-8a42e010482c" executionId="1d448f2f-55ed-4f53-9940-6b46bbd4da20" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="470e9095-5f5f-6538-74c7-0b8e32e7ce8a" executionId="e2f6c6a7-9274-481b-a934-b211e6b90bb3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d6be3663-47dd-a602-6610-0ef6a781afeb" executionId="799834b8-13d1-45fd-83c4-8b96606bc532" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7cedd691-61ae-b4ed-4535-92b31c8ec458" executionId="2eeab74c-6994-4525-a1c1-9c5afa02990e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fc0c7bd8-9876-8dc8-845d-60026f523019" executionId="48b04fd8-00f3-40fc-84b9-7cb6cf124dac" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fe025268-0b08-9615-f696-37612155faab" executionId="7d5ad500-fc67-46f5-b689-3614e149c139" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="be30999f-9617-8b5f-c50a-cf184a91423d" executionId="30fc2226-574a-4c67-8555-2a1d984ea798" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1c390464-843a-afc2-23b6-8a8dde4ee9b8" executionId="92846774-00de-415e-8e92-0e0478999efa" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="9" executed="9" passed="9" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.01] xUnit.net VSTest Adapter v2.8.1+ce9211e970 (64-bit .NET 10.0.10)&#xD;
+[xUnit.net 00:00:00.77]   Discovering: BuildAsana.Application.Tests&#xD;
+[xUnit.net 00:00:01.30]   Discovered:  BuildAsana.Application.Tests&#xD;
+[xUnit.net 00:00:01.34]   Starting:    BuildAsana.Application.Tests&#xD;
+[xUnit.net 00:00:49.59]   Finished:    BuildAsana.Application.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

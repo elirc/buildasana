@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BuildAsana.Application\BuildAsana.Application.csproj" />
+    <ProjectReference Include="..\BuildAsana.Infrastructure\BuildAsana.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
